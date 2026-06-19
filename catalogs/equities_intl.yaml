@@ -1,0 +1,1503 @@
+# Catálogo de ações e índices internacionais — Fonte: Yahoo Finance
+# Migrado de: data/marketdata.py + data/stockdata.py
+
+series:
+
+  # ── Índices EUA ───────────────────────────────────────────────────────────────
+  - unique_id:   SP500
+    provider:    yahoo
+    identifier:  ^GSPC
+    asset_class: equity_index_intl
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "S&P 500"
+
+  - unique_id:   NASDAQ_COMP
+    provider:    yahoo
+    identifier:  ^IXIC
+    asset_class: equity_index_intl
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Nasdaq Composite"
+
+  - unique_id:   NASDAQ100
+    provider:    yahoo
+    identifier:  ^NDX
+    asset_class: equity_index_intl
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Nasdaq 100"
+
+  - unique_id:   DJIA
+    provider:    yahoo
+    identifier:  ^DJI
+    asset_class: equity_index_intl
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Dow Jones Industrial Average"
+
+  - unique_id:   RUSSELL2000
+    provider:    yahoo
+    identifier:  ^RUT
+    asset_class: equity_index_intl
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Russell 2000"
+
+  # ── Índices Europa ────────────────────────────────────────────────────────────
+  - unique_id:   STOXX600
+    provider:    yahoo
+    identifier:  ^STOXX
+    asset_class: equity_index_intl
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Stoxx Europe 600"
+
+  - unique_id:   DAX
+    provider:    yahoo
+    identifier:  ^GDAXI
+    asset_class: equity_index_intl
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "DAX (Alemanha)"
+
+  - unique_id:   FTSE100
+    provider:    yahoo
+    identifier:  ^FTSE
+    asset_class: equity_index_intl
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "FTSE 100 (Reino Unido)"
+
+  - unique_id:   CAC40
+    provider:    yahoo
+    identifier:  ^FCHI
+    asset_class: equity_index_intl
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "CAC 40 (França)"
+
+  # ── Índices Ásia / Mercados Emergentes ────────────────────────────────────────
+  - unique_id:   HANG_SENG
+    provider:    yahoo
+    identifier:  ^HSI
+    asset_class: equity_index_intl
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Hang Seng (Hong Kong)"
+
+  - unique_id:   KOSPI
+    provider:    yahoo
+    identifier:  ^KS11
+    asset_class: equity_index_intl
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "KOSPI (Coreia do Sul)"
+
+  - unique_id:   ASX200
+    provider:    yahoo
+    identifier:  ^AXJO
+    asset_class: equity_index_intl
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "ASX 200 (Austrália)"
+
+  - unique_id:   MSCI_EM
+    provider:    yahoo
+    identifier:  EEM
+    asset_class: equity_index_intl
+    region:      EM
+    frequency:   B
+    lineage:     pipeline
+    description: "MSCI Emerging Markets (EEM ETF)"
+
+  - unique_id:   IPC_MEXICO
+    provider:    yahoo
+    identifier:  ^MXX
+    asset_class: equity_index_intl
+    region:      EM
+    frequency:   B
+    lineage:     pipeline
+    description: "IPC México"
+
+  # ── Ações Tech EUA ────────────────────────────────────────────────────────────
+  - unique_id:   AAPL
+    provider:    yahoo
+    identifier:  AAPL
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Apple Inc."
+
+  - unique_id:   MSFT
+    provider:    yahoo
+    identifier:  MSFT
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Microsoft"
+
+  - unique_id:   GOOGL
+    provider:    yahoo
+    identifier:  GOOGL
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Alphabet (Google)"
+
+  - unique_id:   AMZN
+    provider:    yahoo
+    identifier:  AMZN
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Amazon"
+
+  - unique_id:   NVDA
+    provider:    yahoo
+    identifier:  NVDA
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "NVIDIA"
+
+  - unique_id:   META
+    provider:    yahoo
+    identifier:  META
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Meta Platforms"
+
+  - unique_id:   TSLA
+    provider:    yahoo
+    identifier:  TSLA
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Tesla"
+
+  - unique_id:   AMD
+    provider:    yahoo
+    identifier:  AMD
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "AMD"
+
+  - unique_id:   AVGO
+    provider:    yahoo
+    identifier:  AVGO
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Broadcom"
+
+  - unique_id:   TSM
+    provider:    yahoo
+    identifier:  TSM
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "TSMC ADR"
+
+  - unique_id:   ASML
+    provider:    yahoo
+    identifier:  ASML
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "ASML Holding"
+
+  # ── Software / Cloud ──────────────────────────────────────────────────────────
+  - unique_id:   CRM
+    provider:    yahoo
+    identifier:  CRM
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Salesforce"
+
+  - unique_id:   ORCL
+    provider:    yahoo
+    identifier:  ORCL
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Oracle"
+
+  - unique_id:   ADBE
+    provider:    yahoo
+    identifier:  ADBE
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Adobe"
+
+  - unique_id:   NOW
+    provider:    yahoo
+    identifier:  NOW
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "ServiceNow"
+
+  - unique_id:   SNOW
+    provider:    yahoo
+    identifier:  SNOW
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Snowflake"
+
+  - unique_id:   PLTR
+    provider:    yahoo
+    identifier:  PLTR
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Palantir"
+
+  - unique_id:   CRWD
+    provider:    yahoo
+    identifier:  CRWD
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "CrowdStrike"
+
+  - unique_id:   INTC
+    provider:    yahoo
+    identifier:  INTC
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Intel"
+
+  - unique_id:   QCOM
+    provider:    yahoo
+    identifier:  QCOM
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Qualcomm"
+
+  - unique_id:   MU
+    provider:    yahoo
+    identifier:  MU
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Micron Technology"
+
+  - unique_id:   ARM
+    provider:    yahoo
+    identifier:  ARM
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "ARM Holdings"
+
+  - unique_id:   DDOG
+    provider:    yahoo
+    identifier:  DDOG
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Datadog"
+
+  - unique_id:   MDB
+    provider:    yahoo
+    identifier:  MDB
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "MongoDB"
+
+  - unique_id:   SP400_MID
+    provider:    yahoo
+    identifier:  ^MID
+    asset_class: equity_index_intl
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "S&P 400 MidCap"
+
+  - unique_id:   NIKKEI225
+    provider:    yahoo
+    identifier:  ^N225
+    asset_class: equity_index_intl
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Nikkei 225 (Japão)"
+
+  - unique_id:   NIFTY50
+    provider:    yahoo
+    identifier:  ^NSEI
+    asset_class: equity_index_intl
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Nifty 50 (Índia)"
+
+  - unique_id:   SHANGHAI_COMP
+    provider:    yahoo
+    identifier:  000001.SS
+    asset_class: equity_index_intl
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Shanghai Composite"
+
+  # ── China ─────────────────────────────────────────────────────────────────────
+  - unique_id:   BABA
+    provider:    yahoo
+    identifier:  BABA
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Alibaba ADR"
+
+  - unique_id:   JD
+    provider:    yahoo
+    identifier:  JD
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "JD.com ADR"
+
+  - unique_id:   BIDU
+    provider:    yahoo
+    identifier:  BIDU
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Baidu ADR"
+
+  # ── Índia ──────────────────────────────────────────────────────────────────────
+  - unique_id:   INFY
+    provider:    yahoo
+    identifier:  INFY
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Infosys ADR"
+
+  - unique_id:   HDB
+    provider:    yahoo
+    identifier:  HDB
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "HDFC Bank ADR"
+
+  # ── Ásia Pacífico ─────────────────────────────────────────────────────────────
+  - unique_id:   SE
+    provider:    yahoo
+    identifier:  SE
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Sea Limited (Singapore)"
+
+  - unique_id:   GRAB
+    provider:    yahoo
+    identifier:  GRAB
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Grab Holdings"
+
+  # ── US Blue Chips / Não-Tech ──────────────────────────────────────────────────
+  - unique_id:   JPM
+    provider:    yahoo
+    identifier:  JPM
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "JPMorgan Chase"
+
+  - unique_id:   BAC
+    provider:    yahoo
+    identifier:  BAC
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Bank of America"
+
+  - unique_id:   GS
+    provider:    yahoo
+    identifier:  GS
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Goldman Sachs"
+
+  - unique_id:   MS
+    provider:    yahoo
+    identifier:  MS
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Morgan Stanley"
+
+  - unique_id:   WFC
+    provider:    yahoo
+    identifier:  WFC
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Wells Fargo"
+
+  - unique_id:   C
+    provider:    yahoo
+    identifier:  C
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Citigroup"
+
+  - unique_id:   BLK
+    provider:    yahoo
+    identifier:  BLK
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "BlackRock"
+
+  - unique_id:   AXP
+    provider:    yahoo
+    identifier:  AXP
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "American Express"
+
+  - unique_id:   BRK_B
+    provider:    yahoo
+    identifier:  BRK-B
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Berkshire Hathaway B"
+
+  - unique_id:   V
+    provider:    yahoo
+    identifier:  V
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Visa"
+
+  - unique_id:   MA
+    provider:    yahoo
+    identifier:  MA
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Mastercard"
+
+  - unique_id:   JNJ
+    provider:    yahoo
+    identifier:  JNJ
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Johnson & Johnson"
+
+  - unique_id:   LLY
+    provider:    yahoo
+    identifier:  LLY
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Eli Lilly"
+
+  - unique_id:   UNH
+    provider:    yahoo
+    identifier:  UNH
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "UnitedHealth Group"
+
+  - unique_id:   PFE
+    provider:    yahoo
+    identifier:  PFE
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Pfizer"
+
+  - unique_id:   MRK
+    provider:    yahoo
+    identifier:  MRK
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Merck & Co"
+
+  - unique_id:   ABBV
+    provider:    yahoo
+    identifier:  ABBV
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "AbbVie"
+
+  - unique_id:   TMO
+    provider:    yahoo
+    identifier:  TMO
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Thermo Fisher Scientific"
+
+  - unique_id:   XOM
+    provider:    yahoo
+    identifier:  XOM
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "ExxonMobil"
+
+  - unique_id:   CVX
+    provider:    yahoo
+    identifier:  CVX
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Chevron"
+
+  - unique_id:   COP
+    provider:    yahoo
+    identifier:  COP
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "ConocoPhillips"
+
+  - unique_id:   SLB
+    provider:    yahoo
+    identifier:  SLB
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Schlumberger"
+
+  - unique_id:   HD
+    provider:    yahoo
+    identifier:  HD
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Home Depot"
+
+  - unique_id:   WMT
+    provider:    yahoo
+    identifier:  WMT
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Walmart"
+
+  - unique_id:   COST
+    provider:    yahoo
+    identifier:  COST
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Costco"
+
+  - unique_id:   TGT
+    provider:    yahoo
+    identifier:  TGT
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Target"
+
+  - unique_id:   LOW
+    provider:    yahoo
+    identifier:  LOW
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Lowe's"
+
+  - unique_id:   MCD
+    provider:    yahoo
+    identifier:  MCD
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "McDonald's"
+
+  - unique_id:   SBUX
+    provider:    yahoo
+    identifier:  SBUX
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Starbucks"
+
+  - unique_id:   NKE
+    provider:    yahoo
+    identifier:  NKE
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Nike"
+
+  - unique_id:   KO
+    provider:    yahoo
+    identifier:  KO
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Coca-Cola"
+
+  - unique_id:   PEP
+    provider:    yahoo
+    identifier:  PEP
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "PepsiCo"
+
+  - unique_id:   PG
+    provider:    yahoo
+    identifier:  PG
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Procter & Gamble"
+
+  - unique_id:   PM
+    provider:    yahoo
+    identifier:  PM
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Philip Morris"
+
+  - unique_id:   MDLZ
+    provider:    yahoo
+    identifier:  MDLZ
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Mondelez"
+
+  - unique_id:   CAT
+    provider:    yahoo
+    identifier:  CAT
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Caterpillar"
+
+  - unique_id:   DE
+    provider:    yahoo
+    identifier:  DE
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Deere & Company"
+
+  - unique_id:   HON
+    provider:    yahoo
+    identifier:  HON
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Honeywell"
+
+  - unique_id:   GE
+    provider:    yahoo
+    identifier:  GE
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "GE Aerospace"
+
+  - unique_id:   MMM
+    provider:    yahoo
+    identifier:  MMM
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "3M"
+
+  - unique_id:   BA
+    provider:    yahoo
+    identifier:  BA
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Boeing"
+
+  - unique_id:   UPS
+    provider:    yahoo
+    identifier:  UPS
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "United Parcel Service"
+
+  - unique_id:   UNP
+    provider:    yahoo
+    identifier:  UNP
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Union Pacific"
+
+  - unique_id:   NEE
+    provider:    yahoo
+    identifier:  NEE
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "NextEra Energy"
+
+  - unique_id:   DUK
+    provider:    yahoo
+    identifier:  DUK
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Duke Energy"
+
+  - unique_id:   LIN
+    provider:    yahoo
+    identifier:  LIN
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Linde"
+
+  - unique_id:   BHP
+    provider:    yahoo
+    identifier:  BHP
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "BHP ADR"
+
+  - unique_id:   RIO_ADR
+    provider:    yahoo
+    identifier:  RIO
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Rio Tinto ADR"
+
+  - unique_id:   IBM
+    provider:    yahoo
+    identifier:  IBM
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "IBM"
+
+  - unique_id:   CSCO
+    provider:    yahoo
+    identifier:  CSCO
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Cisco"
+
+  - unique_id:   T
+    provider:    yahoo
+    identifier:  T
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "AT&T"
+
+  - unique_id:   VZ
+    provider:    yahoo
+    identifier:  VZ
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Verizon"
+
+  - unique_id:   TMUS
+    provider:    yahoo
+    identifier:  TMUS
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "T-Mobile US"
+
+  - unique_id:   CMCSA
+    provider:    yahoo
+    identifier:  CMCSA
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Comcast"
+
+  - unique_id:   DIS
+    provider:    yahoo
+    identifier:  DIS
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Walt Disney"
+
+  - unique_id:   NFLX
+    provider:    yahoo
+    identifier:  NFLX
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Netflix"
+
+  - unique_id:   SPOT
+    provider:    yahoo
+    identifier:  SPOT
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Spotify"
+
+  - unique_id:   BKNG
+    provider:    yahoo
+    identifier:  BKNG
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Booking Holdings"
+
+  - unique_id:   NVO
+    provider:    yahoo
+    identifier:  NVO
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Novo Nordisk ADR"
+
+  # ── Europa ────────────────────────────────────────────────────────────────────
+  - unique_id:   SAP
+    provider:    yahoo
+    identifier:  SAP
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "SAP ADR"
+
+  - unique_id:   NSRGY
+    provider:    yahoo
+    identifier:  NSRGY
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Nestlé ADR"
+
+  - unique_id:   RHHBY
+    provider:    yahoo
+    identifier:  RHHBY
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Roche ADR"
+
+  - unique_id:   NVS
+    provider:    yahoo
+    identifier:  NVS
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Novartis ADR"
+
+  - unique_id:   AZN
+    provider:    yahoo
+    identifier:  AZN
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "AstraZeneca ADR"
+
+  - unique_id:   GSK
+    provider:    yahoo
+    identifier:  GSK
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "GSK ADR"
+
+  - unique_id:   SNY
+    provider:    yahoo
+    identifier:  SNY
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Sanofi ADR"
+
+  - unique_id:   UL
+    provider:    yahoo
+    identifier:  UL
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Unilever ADR"
+
+  - unique_id:   BP
+    provider:    yahoo
+    identifier:  BP
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "BP ADR"
+
+  - unique_id:   SHEL
+    provider:    yahoo
+    identifier:  SHEL
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Shell ADR"
+
+  - unique_id:   TTE
+    provider:    yahoo
+    identifier:  TTE
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "TotalEnergies ADR"
+
+  - unique_id:   ING
+    provider:    yahoo
+    identifier:  ING
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "ING Groep ADR"
+
+  - unique_id:   UBS
+    provider:    yahoo
+    identifier:  UBS
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "UBS ADR"
+
+  - unique_id:   DB
+    provider:    yahoo
+    identifier:  DB
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Deutsche Bank ADR"
+
+  - unique_id:   BCS
+    provider:    yahoo
+    identifier:  BCS
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Barclays ADR"
+
+  - unique_id:   SAN
+    provider:    yahoo
+    identifier:  SAN
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Santander ADR"
+
+  - unique_id:   BNP_PA
+    provider:    yahoo
+    identifier:  BNP.PA
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "BNP Paribas (Paris)"
+
+  - unique_id:   EADSY
+    provider:    yahoo
+    identifier:  EADSY
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Airbus ADR"
+
+  - unique_id:   RACE
+    provider:    yahoo
+    identifier:  RACE
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Ferrari"
+
+  - unique_id:   VWAGY
+    provider:    yahoo
+    identifier:  VWAGY
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Volkswagen ADR"
+
+  - unique_id:   STLA
+    provider:    yahoo
+    identifier:  STLA
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Stellantis ADR"
+
+  - unique_id:   VOD
+    provider:    yahoo
+    identifier:  VOD
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Vodafone ADR"
+
+  - unique_id:   TEF
+    provider:    yahoo
+    identifier:  TEF
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Telefónica ADR"
+
+  - unique_id:   ERIC
+    provider:    yahoo
+    identifier:  ERIC
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Ericsson ADR"
+
+  - unique_id:   NOK
+    provider:    yahoo
+    identifier:  NOK
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Nokia ADR"
+
+  - unique_id:   LVMH_PA
+    provider:    yahoo
+    identifier:  MC.PA
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "LVMH (Paris)"
+
+  - unique_id:   HERMES_PA
+    provider:    yahoo
+    identifier:  RMS.PA
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Hermès International (Paris)"
+
+  - unique_id:   LOREAL_PA
+    provider:    yahoo
+    identifier:  OR.PA
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "L'Oréal (Paris)"
+
+  - unique_id:   KERING_PA
+    provider:    yahoo
+    identifier:  KER.PA
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Kering (Paris)"
+
+  - unique_id:   RICHEMONT
+    provider:    yahoo
+    identifier:  CFR.SW
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Richemont (Zurique)"
+
+  - unique_id:   BUD
+    provider:    yahoo
+    identifier:  BUD
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "AB InBev ADR"
+
+  - unique_id:   BASF_DE
+    provider:    yahoo
+    identifier:  BAS.DE
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "BASF (Frankfurt)"
+
+  - unique_id:   SIEMENS_DE
+    provider:    yahoo
+    identifier:  SIE.DE
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Siemens (Frankfurt)"
+
+  - unique_id:   ALLIANZ_DE
+    provider:    yahoo
+    identifier:  ALV.DE
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Allianz (Frankfurt)"
+
+  - unique_id:   INFINEON_DE
+    provider:    yahoo
+    identifier:  IFX.DE
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Infineon (Frankfurt)"
+
+  - unique_id:   TOTALENERGIES_PA
+    provider:    yahoo
+    identifier:  SU.PA
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Schneider Electric (Paris)"
+
+  - unique_id:   SAFRAN_PA
+    provider:    yahoo
+    identifier:  SAF.PA
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Safran (Paris)"
+
+  - unique_id:   DANONE_PA
+    provider:    yahoo
+    identifier:  BN.PA
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Danone (Paris)"
+
+  - unique_id:   AIRFRANCELKM_PA
+    provider:    yahoo
+    identifier:  AI.PA
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Air Liquide (Paris)"
+
+  - unique_id:   ENEL_MI
+    provider:    yahoo
+    identifier:  ENEL.MI
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Enel (Milão)"
+
+  - unique_id:   ADIDAS_DE
+    provider:    yahoo
+    identifier:  ADS.DE
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Adidas (Frankfurt)"
+
+  - unique_id:   INDITEX_MC
+    provider:    yahoo
+    identifier:  ITX.MC
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Inditex (Madrid)"
+
+  - unique_id:   IBERDROLA_MC
+    provider:    yahoo
+    identifier:  IBE.MC
+    asset_class: equity_stock
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Iberdrola ADR"
+
+  - unique_id:   AAL_L
+    provider:    yahoo
+    identifier:  AAL.L
+    asset_class: equity_stock
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "Anglo American (London)"
+
+  # ── Japão ─────────────────────────────────────────────────────────────────────
+  - unique_id:   MUFG
+    provider:    yahoo
+    identifier:  MUFG
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Mitsubishi UFJ Financial ADR"
+
+  - unique_id:   SFTBY
+    provider:    yahoo
+    identifier:  SFTBY
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "SoftBank ADR"
+
+  - unique_id:   TM
+    provider:    yahoo
+    identifier:  TM
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Toyota ADR"
+
+  - unique_id:   HMC
+    provider:    yahoo
+    identifier:  HMC
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Honda ADR"
+
+  - unique_id:   NTDOY
+    provider:    yahoo
+    identifier:  NTDOY
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Nintendo ADR"
+
+  - unique_id:   TAK
+    provider:    yahoo
+    identifier:  TAK
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Takeda Pharmaceutical ADR"
+
+  # ── Coreia do Sul ─────────────────────────────────────────────────────────────
+  - unique_id:   PKX
+    provider:    yahoo
+    identifier:  PKX
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "POSCO ADR"
+
+  # ── China Adicional ───────────────────────────────────────────────────────────
+  - unique_id:   TCEHY
+    provider:    yahoo
+    identifier:  TCEHY
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Tencent ADR"
+
+  - unique_id:   NIO
+    provider:    yahoo
+    identifier:  NIO
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "NIO ADR"
+
+  - unique_id:   PDD
+    provider:    yahoo
+    identifier:  PDD
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "PDD Holdings (Pinduoduo)"
+
+  - unique_id:   NTES
+    provider:    yahoo
+    identifier:  NTES
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "NetEase ADR"
+
+  # ── Índia Adicional ───────────────────────────────────────────────────────────
+  - unique_id:   IBN
+    provider:    yahoo
+    identifier:  IBN
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "ICICI Bank ADR"
+
+  - unique_id:   WIT
+    provider:    yahoo
+    identifier:  WIT
+    asset_class: equity_stock
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "Wipro ADR"

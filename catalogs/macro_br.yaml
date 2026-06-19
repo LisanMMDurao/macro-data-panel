@@ -1,0 +1,844 @@
+# Catálogo de séries macroeconômicas do Brasil — Fonte: BCB/SGS
+# Migrado de: data/collector.py (MacroDataLoader)
+# Linhagem: pipeline (fetch direto da API pública do Banco Central)
+
+series:
+
+  # ── Câmbio ──────────────────────────────────────────────────────────────────
+  - unique_id:   PTAX_VENDA
+    provider:    bcb_sgs
+    identifier:  "1"
+    asset_class: fx_rate
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "PTAX Venda (taxa de câmbio oficial USD/BRL)"
+    metadata:
+      categoria:           cambio
+      publication_latency: tempo_real
+
+  - unique_id:   PTAX_COMPRA
+    provider:    bcb_sgs
+    identifier:  "10813"
+    asset_class: fx_rate
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "PTAX Compra (taxa de câmbio oficial USD/BRL)"
+    metadata:
+      categoria:           cambio
+      publication_latency: tempo_real
+
+  # ── Política Monetária ───────────────────────────────────────────────────────
+  - unique_id:   SELIC_DIARIA
+    provider:    bcb_sgs
+    identifier:  "11"
+    asset_class: rate_policy
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Taxa Selic diária (% a.d.)"
+    metadata:
+      categoria:           politica_monetaria
+      publication_latency: tempo_real
+
+  - unique_id:   CDI_DIARIO
+    provider:    bcb_sgs
+    identifier:  "12"
+    asset_class: rate_market
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "CDI diário (% a.d.)"
+    metadata:
+      categoria:           politica_monetaria
+      publication_latency: tempo_real
+
+  - unique_id:   SWAP_DI_PRE_360
+    provider:    bcb_sgs
+    identifier:  "7811"
+    asset_class: rate_market
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Swap DI x Pré 360 dias"
+    metadata:
+      categoria:           mercado_juros
+      publication_latency: tempo_real
+
+  - unique_id:   RESERVAS_INTERNACIONAIS
+    provider:    bcb_sgs
+    identifier:  "13621"
+    asset_class: macro_external
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Reservas Internacionais (US$ milhões)"
+    metadata:
+      categoria:           setor_externo
+      publication_latency: muito_baixa
+
+  # ── Expectativas (FOCUS) ──────────────────────────────────────────────────────
+  - unique_id:   FOCUS_IPCA_12M
+    provider:    bcb_sgs
+    identifier:  "13522"
+    asset_class: macro_expectation
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "FOCUS — Expectativa IPCA acumulado 12 meses"
+    metadata:
+      categoria:           expectativas
+      publication_latency: muito_baixa
+
+  - unique_id:   FOCUS_IPCA_ANO
+    provider:    bcb_sgs
+    identifier:  "13521"
+    asset_class: macro_expectation
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "FOCUS — Expectativa IPCA corrente no ano"
+    metadata:
+      categoria:           expectativas
+      publication_latency: muito_baixa
+
+  - unique_id:   FOCUS_SELIC_FIM_ANO
+    provider:    bcb_sgs
+    identifier:  "13523"
+    asset_class: macro_expectation
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "FOCUS — Expectativa Selic fim de ano"
+    metadata:
+      categoria:           expectativas
+      publication_latency: muito_baixa
+
+  - unique_id:   FOCUS_PIB_ANO
+    provider:    bcb_sgs
+    identifier:  "13524"
+    asset_class: macro_expectation
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "FOCUS — Expectativa PIB no ano"
+    metadata:
+      categoria:           expectativas
+      publication_latency: muito_baixa
+
+  - unique_id:   FOCUS_CAMBIO_FIM_ANO
+    provider:    bcb_sgs
+    identifier:  "13525"
+    asset_class: macro_expectation
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "FOCUS — Expectativa câmbio fim de ano"
+    metadata:
+      categoria:           expectativas
+      publication_latency: muito_baixa
+
+  # ── Inflação ─────────────────────────────────────────────────────────────────
+  - unique_id:   IPCA_MENSAL
+    provider:    bcb_sgs
+    identifier:  "433"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IPCA variação mensal (%)"
+    metadata:
+      categoria:           inflacao
+      publication_latency: media
+
+  - unique_id:   IPCA15
+    provider:    bcb_sgs
+    identifier:  "7478"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IPCA-15 variação mensal (%)"
+    metadata:
+      categoria:           inflacao
+      publication_latency: baixa
+
+  - unique_id:   IPCA15_ACUM_12M
+    provider:    bcb_sgs
+    identifier:  "7479"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IPCA-15 acumulado 12 meses (%)"
+    metadata:
+      categoria:           inflacao
+      publication_latency: baixa
+
+  - unique_id:   IGPM_MENSAL
+    provider:    bcb_sgs
+    identifier:  "189"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IGP-M variação mensal (%)"
+    metadata:
+      categoria:           inflacao
+      publication_latency: media
+
+  - unique_id:   IGPDI_MENSAL
+    provider:    bcb_sgs
+    identifier:  "190"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IGP-DI variação mensal (%)"
+    metadata:
+      categoria:           inflacao
+      publication_latency: media
+
+  - unique_id:   IPCA_NUCLEO_EX0
+    provider:    bcb_sgs
+    identifier:  "11427"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IPCA Núcleo exclusão EX0"
+    metadata:
+      categoria:           inflacao_nucleo
+      publication_latency: media
+
+  - unique_id:   IPCA_NUCLEO_EX3
+    provider:    bcb_sgs
+    identifier:  "27839"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IPCA Núcleo exclusão EX3"
+    metadata:
+      categoria:           inflacao_nucleo
+      publication_latency: media
+
+  - unique_id:   IPCA_NUCLEO_MA
+    provider:    bcb_sgs
+    identifier:  "4466"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IPCA Núcleo Médias Aparadas"
+    metadata:
+      categoria:           inflacao_nucleo
+      publication_latency: media
+
+  - unique_id:   IPCA_NUCLEO_DP
+    provider:    bcb_sgs
+    identifier:  "16122"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IPCA Núcleo Dupla Ponderação"
+    metadata:
+      categoria:           inflacao_nucleo
+      publication_latency: media
+
+  - unique_id:   IPCA_LIVRES
+    provider:    bcb_sgs
+    identifier:  "11428"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IPCA Preços Livres"
+    metadata:
+      categoria:           inflacao
+      publication_latency: media
+
+  - unique_id:   IPCA_ADMINISTRADOS
+    provider:    bcb_sgs
+    identifier:  "4449"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IPCA Administrados"
+    metadata:
+      categoria:           inflacao
+      publication_latency: media
+
+  - unique_id:   IPCA_SERVICOS
+    provider:    bcb_sgs
+    identifier:  "10844"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IPCA Serviços"
+    metadata:
+      categoria:           inflacao
+      publication_latency: media
+
+  - unique_id:   IPCA_BENS_IND
+    provider:    bcb_sgs
+    identifier:  "27864"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IPCA Bens Industriais"
+    metadata:
+      categoria:           inflacao
+      publication_latency: media
+
+  - unique_id:   IPCA_ALIMENTACAO
+    provider:    bcb_sgs
+    identifier:  "27863"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IPCA Alimentação no Domicílio"
+    metadata:
+      categoria:           inflacao
+      publication_latency: media
+
+  - unique_id:   IPCA_DIFUSAO
+    provider:    bcb_sgs
+    identifier:  "21379"
+    asset_class: macro_inflation
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IPCA Índice de Difusão"
+    metadata:
+      categoria:           inflacao
+      publication_latency: media
+
+  # ── Atividade Econômica ───────────────────────────────────────────────────────
+  - unique_id:   IBC_BR
+    provider:    bcb_sgs
+    identifier:  "24364"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IBC-Br (proxy mensal do PIB)"
+    metadata:
+      categoria:           atividade
+      publication_latency: alta
+
+  - unique_id:   IBC_BR_SA
+    provider:    bcb_sgs
+    identifier:  "24363"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "IBC-Br Dessazonalizado"
+    metadata:
+      categoria:           atividade
+      publication_latency: alta
+
+  - unique_id:   PRODUCAO_INDUSTRIAL
+    provider:    bcb_sgs
+    identifier:  "21859"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Produção Industrial (PIM-PF)"
+    metadata:
+      categoria:           atividade
+      publication_latency: alta
+
+  - unique_id:   PRODUCAO_INDUSTRIAL_SA
+    provider:    bcb_sgs
+    identifier:  "28503"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Produção Industrial Dessazonalizada"
+    metadata:
+      categoria:           atividade
+      publication_latency: alta
+
+  - unique_id:   VENDAS_VAREJO
+    provider:    bcb_sgs
+    identifier:  "1455"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Vendas no Varejo (PMC)"
+    metadata:
+      categoria:           atividade
+      publication_latency: alta
+
+  - unique_id:   VENDAS_VAREJO_AMPLIADO
+    provider:    bcb_sgs
+    identifier:  "1474"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Vendas no Varejo Ampliado (PMC)"
+    metadata:
+      categoria:           atividade
+      publication_latency: alta
+
+  - unique_id:   PMS_SERVICOS
+    provider:    bcb_sgs
+    identifier:  "23982"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "PMS Volume de Serviços"
+    metadata:
+      categoria:           atividade
+      publication_latency: alta
+
+  - unique_id:   NUCI
+    provider:    bcb_sgs
+    identifier:  "24352"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "NUCI — Nível de Utilização da Capacidade Instalada (FGV)"
+    metadata:
+      categoria:           atividade
+      publication_latency: muito_baixa
+
+  - unique_id:   ICC_FECOMERCIO
+    provider:    bcb_sgs
+    identifier:  "4393"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "ICC Fecomércio — Confiança do Consumidor"
+    metadata:
+      categoria:           confianca
+      publication_latency: muito_baixa
+
+  # ── Crédito e Agregados Monetários ───────────────────────────────────────────
+  - unique_id:   CREDITO_TOTAL
+    provider:    bcb_sgs
+    identifier:  "20539"
+    asset_class: macro_credit
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Crédito Total (estoque)"
+    metadata:
+      categoria:           credito
+      publication_latency: alta
+
+  - unique_id:   CREDITO_PF
+    provider:    bcb_sgs
+    identifier:  "20540"
+    asset_class: macro_credit
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Crédito Pessoa Física"
+    metadata:
+      categoria:           credito
+      publication_latency: alta
+
+  - unique_id:   CREDITO_PJ
+    provider:    bcb_sgs
+    identifier:  "20541"
+    asset_class: macro_credit
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Crédito Pessoa Jurídica"
+    metadata:
+      categoria:           credito
+      publication_latency: alta
+
+  - unique_id:   SPREAD_BANCARIO
+    provider:    bcb_sgs
+    identifier:  "20783"
+    asset_class: macro_credit
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Spread Bancário Total (p.p.)"
+    metadata:
+      categoria:           credito
+      publication_latency: alta
+
+  - unique_id:   INADIMPLENCIA
+    provider:    bcb_sgs
+    identifier:  "21082"
+    asset_class: macro_credit
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Inadimplência Total (%)"
+    metadata:
+      categoria:           credito
+      publication_latency: alta
+
+  - unique_id:   M1
+    provider:    bcb_sgs
+    identifier:  "27788"
+    asset_class: macro_credit
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "M1 — Papel-moeda em poder do público + depósitos à vista"
+    metadata:
+      categoria:           monetario
+      publication_latency: muito_baixa
+
+  - unique_id:   M2
+    provider:    bcb_sgs
+    identifier:  "27810"
+    asset_class: macro_credit
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "M2"
+    metadata:
+      categoria:           monetario
+      publication_latency: muito_baixa
+
+  - unique_id:   M3
+    provider:    bcb_sgs
+    identifier:  "27813"
+    asset_class: macro_credit
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "M3"
+    metadata:
+      categoria:           monetario
+      publication_latency: muito_baixa
+
+  - unique_id:   M4
+    provider:    bcb_sgs
+    identifier:  "27815"
+    asset_class: macro_credit
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "M4"
+    metadata:
+      categoria:           monetario
+      publication_latency: muito_baixa
+
+  # ── Setor Externo ─────────────────────────────────────────────────────────────
+  - unique_id:   BALANCA_COMERCIAL
+    provider:    bcb_sgs
+    identifier:  "22707"
+    asset_class: macro_external
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Balança Comercial (US$ milhões)"
+    metadata:
+      categoria:           setor_externo
+      publication_latency: muito_baixa
+
+  - unique_id:   EXPORTACOES_FOB
+    provider:    bcb_sgs
+    identifier:  "22706"
+    asset_class: macro_external
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Exportações FOB (US$ milhões)"
+    metadata:
+      categoria:           setor_externo
+      publication_latency: muito_baixa
+
+  - unique_id:   IMPORTACOES_FOB
+    provider:    bcb_sgs
+    identifier:  "22705"
+    asset_class: macro_external
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Importações FOB (US$ milhões)"
+    metadata:
+      categoria:           setor_externo
+      publication_latency: muito_baixa
+
+  - unique_id:   TRANSACOES_CORRENTES
+    provider:    bcb_sgs
+    identifier:  "22701"
+    asset_class: macro_external
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Transações Correntes (US$ milhões)"
+    metadata:
+      categoria:           setor_externo
+      publication_latency: muito_baixa
+
+  - unique_id:   IDP
+    provider:    bcb_sgs
+    identifier:  "22704"
+    asset_class: macro_external
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Investimento Direto no País (US$ milhões)"
+    metadata:
+      categoria:           setor_externo
+      publication_latency: muito_baixa
+
+  - unique_id:   TERMOS_DE_TROCA
+    provider:    bcb_sgs
+    identifier:  "11752"
+    asset_class: macro_external
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Termos de Troca"
+    metadata:
+      categoria:           setor_externo
+      publication_latency: alta
+
+  # ── Fiscal ────────────────────────────────────────────────────────────────────
+  - unique_id:   RESULTADO_PRIMARIO
+    provider:    bcb_sgs
+    identifier:  "5793"
+    asset_class: macro_fiscal
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Resultado Primário do Governo Central (R$ milhões)"
+    metadata:
+      categoria:           fiscal
+      publication_latency: alta
+
+  - unique_id:   DIVIDA_LIQUIDA_PIB
+    provider:    bcb_sgs
+    identifier:  "4513"
+    asset_class: macro_fiscal
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Dívida Líquida do Setor Público / PIB (%)"
+    metadata:
+      categoria:           fiscal
+      publication_latency: alta
+
+  - unique_id:   DIVIDA_BRUTA_PIB
+    provider:    bcb_sgs
+    identifier:  "13762"
+    asset_class: macro_fiscal
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Dívida Bruta do Governo Geral / PIB (%)"
+    metadata:
+      categoria:           fiscal
+      publication_latency: alta
+
+  - unique_id:   ARRECADACAO_FEDERAL
+    provider:    bcb_sgs
+    identifier:  "7620"
+    asset_class: macro_fiscal
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Arrecadação Federal (R$ milhões)"
+    metadata:
+      categoria:           fiscal
+      publication_latency: muito_baixa
+
+  # ── Mercado de Trabalho ───────────────────────────────────────────────────────
+  - unique_id:   CAGED_SALDO
+    provider:    bcb_sgs
+    identifier:  "28763"
+    asset_class: macro_labor
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "CAGED — Saldo de empregos formais"
+    metadata:
+      categoria:           trabalho
+      publication_latency: media
+
+  - unique_id:   TAXA_DESEMPREGO
+    provider:    bcb_sgs
+    identifier:  "24369"
+    asset_class: macro_labor
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Taxa de Desemprego PNAD Contínua (%)"
+    metadata:
+      categoria:           trabalho
+      publication_latency: alta
+
+  - unique_id:   POPULACAO_OCUPADA
+    provider:    bcb_sgs
+    identifier:  "24379"
+    asset_class: macro_labor
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "População Ocupada (PNAD Contínua, mil pessoas)"
+    metadata:
+      categoria:           trabalho
+      publication_latency: alta
+
+  - unique_id:   RENDIMENTO_MEDIO
+    provider:    bcb_sgs
+    identifier:  "24382"
+    asset_class: macro_labor
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Rendimento Médio Real do Trabalho (R$)"
+    metadata:
+      categoria:           trabalho
+      publication_latency: alta
+
+  - unique_id:   MASSA_SALARIAL
+    provider:    bcb_sgs
+    identifier:  "28544"
+    asset_class: macro_labor
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Massa Salarial Real (R$ bilhões)"
+    metadata:
+      categoria:           trabalho
+      publication_latency: alta
+
+  - unique_id:   TAXA_PARTICIPACAO
+    provider:    bcb_sgs
+    identifier:  "28543"
+    asset_class: macro_labor
+    region:      BR
+    frequency:   ME
+    lineage:     pipeline
+    description: "Taxa de Participação na Força de Trabalho (%)"
+    metadata:
+      categoria:           trabalho
+      publication_latency: alta
+
+  # ── PIB (Componentes) ─────────────────────────────────────────────────────────
+  - unique_id:   PIB_REAL
+    provider:    bcb_sgs
+    identifier:  "22099"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   QE
+    lineage:     pipeline
+    description: "PIB Real (R$ milhões encadeados)"
+    metadata:
+      categoria:           pib
+      publication_latency: muito_alta
+
+  - unique_id:   PIB_VAR_ANUAL
+    provider:    bcb_sgs
+    identifier:  "22109"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   QE
+    lineage:     pipeline
+    description: "PIB — Variação Anual (%)"
+    metadata:
+      categoria:           pib
+      publication_latency: muito_alta
+
+  - unique_id:   CONSUMO_FAMILIAS
+    provider:    bcb_sgs
+    identifier:  "22100"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   QE
+    lineage:     pipeline
+    description: "Consumo das Famílias (R$ milhões encadeados)"
+    metadata:
+      categoria:           pib
+      publication_latency: muito_alta
+
+  - unique_id:   FBCF
+    provider:    bcb_sgs
+    identifier:  "22102"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   QE
+    lineage:     pipeline
+    description: "Formação Bruta de Capital Fixo (R$ milhões encadeados)"
+    metadata:
+      categoria:           pib
+      publication_latency: muito_alta
+
+  - unique_id:   CONSUMO_GOVERNO
+    provider:    bcb_sgs
+    identifier:  "22101"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   QE
+    lineage:     pipeline
+    description: "Consumo do Governo (R$ milhões encadeados)"
+    metadata:
+      categoria:           pib
+      publication_latency: muito_alta
+
+  - unique_id:   PIB_AGROPECUARIA
+    provider:    bcb_sgs
+    identifier:  "22105"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   QE
+    lineage:     pipeline
+    description: "PIB Agropecuária (R$ milhões encadeados)"
+    metadata:
+      categoria:           pib
+      publication_latency: muito_alta
+
+  - unique_id:   PIB_INDUSTRIA
+    provider:    bcb_sgs
+    identifier:  "22106"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   QE
+    lineage:     pipeline
+    description: "PIB Indústria (R$ milhões encadeados)"
+    metadata:
+      categoria:           pib
+      publication_latency: muito_alta
+
+  - unique_id:   PIB_SERVICOS
+    provider:    bcb_sgs
+    identifier:  "22107"
+    asset_class: macro_activity
+    region:      BR
+    frequency:   QE
+    lineage:     pipeline
+    description: "PIB Serviços (R$ milhões encadeados)"
+    metadata:
+      categoria:           pib
+      publication_latency: muito_alta
+
+  # ── Global (via BCB) ──────────────────────────────────────────────────────────
+  - unique_id:   FED_FUNDS
+    provider:    bcb_sgs
+    identifier:  "3865"
+    asset_class: rate_policy
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Fed Funds Rate (%)"
+    metadata:
+      categoria:           politica_monetaria_global
+      publication_latency: tempo_real

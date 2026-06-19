@@ -1,0 +1,123 @@
+# Catálogo de criptoativos — Fonte: Yahoo Finance
+# Migrado de: data/marketdata.py
+# Nota: criptoativos operam 24/7 inclusive nos fins-de-semana.
+# YahooProvider detecta automaticamente pelo sufixo -USD e não filtra finais-de-semana.
+
+series:
+
+  - unique_id:   BTC_USD
+    provider:    yahoo
+    identifier:  BTC-USD
+    asset_class: crypto
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Bitcoin (USD)"
+
+  - unique_id:   ETH_USD
+    provider:    yahoo
+    identifier:  ETH-USD
+    asset_class: crypto
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Ethereum (USD)"
+
+  - unique_id:   SOL_USD
+    provider:    yahoo
+    identifier:  SOL-USD
+    asset_class: crypto
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Solana (USD)"
+
+  - unique_id:   BNB_USD
+    provider:    yahoo
+    identifier:  BNB-USD
+    asset_class: crypto
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "BNB (USD)"
+
+  - unique_id:   XRP_USD
+    provider:    yahoo
+    identifier:  XRP-USD
+    asset_class: crypto
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "XRP (USD)"
+
+  - unique_id:   ADA_USD
+    provider:    yahoo
+    identifier:  ADA-USD
+    asset_class: crypto
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Cardano (USD)"
+
+  - unique_id:   AVAX_USD
+    provider:    yahoo
+    identifier:  AVAX-USD
+    asset_class: crypto
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Avalanche (USD)"
+
+  - unique_id:   DOT_USD
+    provider:    yahoo
+    identifier:  DOT-USD
+    asset_class: crypto
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Polkadot (USD)"
+
+  - unique_id:   LINK_USD
+    provider:    yahoo
+    identifier:  LINK-USD
+    asset_class: crypto
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Chainlink (USD)"
+
+  - unique_id:   MATIC_USD
+    provider:    yahoo
+    identifier:  MATIC-USD
+    asset_class: crypto
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Polygon (USD)"
+
+  - unique_id:   DOGE_USD
+    provider:    yahoo
+    identifier:  DOGE-USD
+    asset_class: crypto
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Dogecoin (USD)"
+
+  - unique_id:   LTC_USD
+    provider:    yahoo
+    identifier:  LTC-USD
+    asset_class: crypto
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Litecoin (USD)"
+
+  - unique_id:   HASH11
+    provider:    yahoo
+    identifier:  HASH11.SA
+    asset_class: crypto
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Hashdex Nasdaq Crypto Index Brasil ETF (HASH11)"

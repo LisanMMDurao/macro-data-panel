@@ -1,0 +1,288 @@
+# Catálogo de câmbio, commodities e volatilidade — Fonte: Yahoo Finance
+# Migrado de: data/marketdata.py (MarketDataExtractor)
+
+series:
+
+  # ── Câmbio ───────────────────────────────────────────────────────────────────
+  - unique_id:   DXY
+    provider:    yahoo
+    identifier:  DX-Y.NYB
+    asset_class: fx_rate
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "US Dollar Index (DXY)"
+
+  - unique_id:   EURUSD
+    provider:    yahoo
+    identifier:  EURUSD=X
+    asset_class: fx_rate
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "EUR/USD"
+
+  - unique_id:   USDJPY
+    provider:    yahoo
+    identifier:  JPY=X
+    asset_class: fx_rate
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "USD/JPY"
+
+  - unique_id:   GBPUSD
+    provider:    yahoo
+    identifier:  GBPUSD=X
+    asset_class: fx_rate
+    region:      EU
+    frequency:   B
+    lineage:     pipeline
+    description: "GBP/USD"
+
+  - unique_id:   USDBRL
+    provider:    yahoo
+    identifier:  BRL=X
+    asset_class: fx_rate
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "USD/BRL"
+
+  - unique_id:   USDCNY
+    provider:    yahoo
+    identifier:  CNY=X
+    asset_class: fx_rate
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "USD/CNY"
+
+  # ── Volatilidade ─────────────────────────────────────────────────────────────
+  - unique_id:   VIX
+    provider:    yahoo
+    identifier:  ^VIX
+    asset_class: volatility_index
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "CBOE VIX — Índice de volatilidade implícita S&P 500"
+
+  - unique_id:   VXN
+    provider:    yahoo
+    identifier:  ^VXN
+    asset_class: volatility_index
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "CBOE VXN — Volatilidade implícita Nasdaq 100"
+
+  - unique_id:   MOVE_INDEX
+    provider:    yahoo
+    identifier:  ^MOVE
+    asset_class: volatility_index
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "MOVE Index — Volatilidade implícita Treasuries"
+
+  # ── Commodities — Energia ─────────────────────────────────────────────────────
+  - unique_id:   BRENT
+    provider:    yahoo
+    identifier:  BZ=F
+    asset_class: commodity_energy
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Petróleo Brent Futures (US$/barril)"
+
+  - unique_id:   WTI
+    provider:    yahoo
+    identifier:  CL=F
+    asset_class: commodity_energy
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Petróleo WTI Futures (US$/barril)"
+
+  - unique_id:   GAS_NATURAL
+    provider:    yahoo
+    identifier:  NG=F
+    asset_class: commodity_energy
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Gás Natural Futures (US$/MMBtu)"
+
+  - unique_id:   GASOLINA_RBOB
+    provider:    yahoo
+    identifier:  RB=F
+    asset_class: commodity_energy
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Gasolina RBOB Futures"
+
+  - unique_id:   HEATING_OIL
+    provider:    yahoo
+    identifier:  HO=F
+    asset_class: commodity_energy
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Heating Oil Futures"
+
+  # ── Commodities — Metais ──────────────────────────────────────────────────────
+  - unique_id:   OURO
+    provider:    yahoo
+    identifier:  GC=F
+    asset_class: commodity_metal
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Ouro Futures (US$/oz troy)"
+
+  - unique_id:   PRATA
+    provider:    yahoo
+    identifier:  SI=F
+    asset_class: commodity_metal
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Prata Futures (US$/oz troy)"
+
+  - unique_id:   COBRE
+    provider:    yahoo
+    identifier:  HG=F
+    asset_class: commodity_metal
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Cobre Futures (US$/lb)"
+
+  - unique_id:   PLATINA
+    provider:    yahoo
+    identifier:  PL=F
+    asset_class: commodity_metal
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Platina Futures (US$/oz troy)"
+
+  - unique_id:   PALADIO
+    provider:    yahoo
+    identifier:  PA=F
+    asset_class: commodity_metal
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Paládio Futures (US$/oz troy)"
+
+  - unique_id:   ALUMINIO
+    provider:    yahoo
+    identifier:  ALI=F
+    asset_class: commodity_metal
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Alumínio Futures"
+
+  # ── Commodities — Agrícolas ───────────────────────────────────────────────────
+  - unique_id:   SOJA
+    provider:    yahoo
+    identifier:  ZS=F
+    asset_class: commodity_agri
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Soja Futures (US¢/bushel)"
+
+  - unique_id:   MILHO
+    provider:    yahoo
+    identifier:  ZC=F
+    asset_class: commodity_agri
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Milho Futures (US¢/bushel)"
+
+  - unique_id:   TRIGO
+    provider:    yahoo
+    identifier:  ZW=F
+    asset_class: commodity_agri
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Trigo Futures (US¢/bushel)"
+
+  - unique_id:   CAFE
+    provider:    yahoo
+    identifier:  KC=F
+    asset_class: commodity_agri
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Café Arábica Futures (US¢/lb)"
+
+  - unique_id:   ACUCAR
+    provider:    yahoo
+    identifier:  SB=F
+    asset_class: commodity_agri
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Açúcar #11 Futures (US¢/lb)"
+
+  - unique_id:   ALGODAO
+    provider:    yahoo
+    identifier:  CT=F
+    asset_class: commodity_agri
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Algodão Futures (US¢/lb)"
+
+  - unique_id:   CACAU
+    provider:    yahoo
+    identifier:  CC=F
+    asset_class: commodity_agri
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Cacau Futures (US$/ton)"
+
+  - unique_id:   SUCO_LARANJA
+    provider:    yahoo
+    identifier:  OJ=F
+    asset_class: commodity_agri
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Suco de Laranja Futures"
+
+  - unique_id:   BOI_GORDO
+    provider:    yahoo
+    identifier:  LE=F
+    asset_class: commodity_agri
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Boi Gordo Live Cattle Futures (US¢/lb)"
+
+  - unique_id:   FARELO_SOJA
+    provider:    yahoo
+    identifier:  ZM=F
+    asset_class: commodity_agri
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Farelo de Soja Futures"
+
+  - unique_id:   OLEO_SOJA
+    provider:    yahoo
+    identifier:  ZL=F
+    asset_class: commodity_agri
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Óleo de Soja Futures"

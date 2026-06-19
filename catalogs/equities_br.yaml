@@ -1,0 +1,845 @@
+# Catálogo de ações e índices brasileiros — Fonte: Yahoo Finance
+# Migrado de: data/stockdata.py + data/marketdata.py
+
+series:
+
+  # ── Índices ───────────────────────────────────────────────────────────────────
+  - unique_id:   IBOVESPA
+    provider:    yahoo
+    identifier:  ^BVSP
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Ibovespa"
+
+  - unique_id:   IFIX
+    provider:    yahoo
+    identifier:  IFIX.SA
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "IFIX — Índice de Fundos Imobiliários"
+
+  - unique_id:   IDIV
+    provider:    yahoo
+    identifier:  DIVO11.SA
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "IDIV — Índice Dividendos"
+
+  - unique_id:   BDRX
+    provider:    yahoo
+    identifier:  BDRX11.SA
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "BDRX — Índice de BDRs"
+
+  - unique_id:   IBX100
+    provider:    yahoo
+    identifier:  ^IBX100
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "IBX-100 — 100 ações mais negociadas na B3"
+
+  - unique_id:   IBX50
+    provider:    yahoo
+    identifier:  ^IBX50
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "IBX-50 — 50 ações mais negociadas na B3"
+
+  - unique_id:   SMAL11
+    provider:    yahoo
+    identifier:  SMAL11.SA
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Small Cap Brasil (SMAL11)"
+
+  - unique_id:   IVVB11
+    provider:    yahoo
+    identifier:  IVVB11.SA
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF iShares S&P 500 em BRL (IVVB11)"
+
+  - unique_id:   MLCX11
+    provider:    yahoo
+    identifier:  MLCX11.SA
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Blue Chips BR (MLCX11 — MLCX)"
+
+  - unique_id:   ECOO11
+    provider:    yahoo
+    identifier:  ECOO11.SA
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Sustentabilidade Empresarial (ECOO11)"
+
+  - unique_id:   ISUS11
+    provider:    yahoo
+    identifier:  ISUS11.SA
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF ISE Sustentabilidade (ISUS11)"
+
+  - unique_id:   UTIL11
+    provider:    yahoo
+    identifier:  UTIL11.SA
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Utilidades Públicas BR (UTIL11)"
+
+  - unique_id:   FIND11
+    provider:    yahoo
+    identifier:  FIND11.SA
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Financeiro BR (FIND11)"
+
+  - unique_id:   BOVV11
+    provider:    yahoo
+    identifier:  BOVV11.SA
+    asset_class: equity_index_br
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF iShares Ibovespa (BOVV11)"
+
+  # ── Financeiro ────────────────────────────────────────────────────────────────
+  - unique_id:   ITUB4
+    provider:    yahoo
+    identifier:  ITUB4.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Itaú Unibanco PN"
+
+  - unique_id:   BBDC4
+    provider:    yahoo
+    identifier:  BBDC4.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Bradesco PN"
+
+  - unique_id:   BBAS3
+    provider:    yahoo
+    identifier:  BBAS3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Banco do Brasil ON"
+
+  - unique_id:   SANB11
+    provider:    yahoo
+    identifier:  SANB11.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Santander Brasil Units"
+
+  - unique_id:   BPAC11
+    provider:    yahoo
+    identifier:  BPAC11.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "BTG Pactual Units"
+
+  - unique_id:   B3SA3
+    provider:    yahoo
+    identifier:  B3SA3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "B3 ON"
+
+  - unique_id:   ITSA4
+    provider:    yahoo
+    identifier:  ITSA4.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Itaúsa PN"
+
+  - unique_id:   BBSE3
+    provider:    yahoo
+    identifier:  BBSE3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "BB Seguridade ON"
+
+  - unique_id:   PSSA3
+    provider:    yahoo
+    identifier:  PSSA3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Porto Seguro ON"
+
+  # ── Energia ───────────────────────────────────────────────────────────────────
+  - unique_id:   PETR4
+    provider:    yahoo
+    identifier:  PETR4.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Petrobras PN"
+
+  - unique_id:   PETR3
+    provider:    yahoo
+    identifier:  PETR3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Petrobras ON"
+
+  - unique_id:   PRIO3
+    provider:    yahoo
+    identifier:  PRIO3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "PRIO ON"
+
+  - unique_id:   CSAN3
+    provider:    yahoo
+    identifier:  CSAN3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Cosan ON"
+
+  - unique_id:   VBBR3
+    provider:    yahoo
+    identifier:  VBBR3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Vibra Energia ON"
+
+  # ── Mineração e Siderurgia ────────────────────────────────────────────────────
+  - unique_id:   VALE3
+    provider:    yahoo
+    identifier:  VALE3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Vale ON"
+
+  - unique_id:   CSNA3
+    provider:    yahoo
+    identifier:  CSNA3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "CSN ON"
+
+  - unique_id:   GGBR4
+    provider:    yahoo
+    identifier:  GGBR4.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Gerdau PN"
+
+  - unique_id:   USIM5
+    provider:    yahoo
+    identifier:  USIM5.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Usiminas PNA"
+
+  - unique_id:   SUZB3
+    provider:    yahoo
+    identifier:  SUZB3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Suzano ON"
+
+  # ── Consumo e Varejo ──────────────────────────────────────────────────────────
+  - unique_id:   RENT3
+    provider:    yahoo
+    identifier:  RENT3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Localiza ON"
+
+  - unique_id:   MGLU3
+    provider:    yahoo
+    identifier:  MGLU3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Magazine Luiza ON"
+
+  - unique_id:   LREN3
+    provider:    yahoo
+    identifier:  LREN3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Lojas Renner ON"
+
+  - unique_id:   ABEV3
+    provider:    yahoo
+    identifier:  ABEV3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Ambev ON"
+
+  - unique_id:   JBSS3
+    provider:    yahoo
+    identifier:  JBSS3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "JBS ON"
+
+  - unique_id:   RADL3
+    provider:    yahoo
+    identifier:  RADL3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Raia Drogasil ON"
+
+  # ── Saúde ─────────────────────────────────────────────────────────────────────
+  - unique_id:   RDOR3
+    provider:    yahoo
+    identifier:  RDOR3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Rede D'Or ON"
+
+  - unique_id:   HAPV3
+    provider:    yahoo
+    identifier:  HAPV3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Hapvida ON"
+
+  - unique_id:   FLRY3
+    provider:    yahoo
+    identifier:  FLRY3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Fleury ON"
+
+  # ── Indústria e Infraestrutura ────────────────────────────────────────────────
+  - unique_id:   WEGE3
+    provider:    yahoo
+    identifier:  WEGE3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "WEG ON"
+
+  - unique_id:   EMBR3
+    provider:    yahoo
+    identifier:  EMBR3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Embraer ON"
+
+  - unique_id:   RAIL3
+    provider:    yahoo
+    identifier:  RAIL3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Rumo ON"
+
+  - unique_id:   CCRO3
+    provider:    yahoo
+    identifier:  CCRO3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "CCR ON"
+
+  # ── Utilities / Energia Elétrica ──────────────────────────────────────────────
+  - unique_id:   ELET3
+    provider:    yahoo
+    identifier:  ELET3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Eletrobras ON"
+
+  - unique_id:   EGIE3
+    provider:    yahoo
+    identifier:  EGIE3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Engie Brasil ON"
+
+  - unique_id:   EQTL3
+    provider:    yahoo
+    identifier:  EQTL3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Equatorial ON"
+
+  - unique_id:   CPFE3
+    provider:    yahoo
+    identifier:  CPFE3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "CPFL Energia ON"
+
+  - unique_id:   CMIG4
+    provider:    yahoo
+    identifier:  CMIG4.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Cemig PN"
+
+  - unique_id:   SBSP3
+    provider:    yahoo
+    identifier:  SBSP3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Sabesp ON"
+
+  # ── Telecom ───────────────────────────────────────────────────────────────────
+  - unique_id:   VIVT3
+    provider:    yahoo
+    identifier:  VIVT3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Telefônica Brasil (Vivo) ON"
+
+  - unique_id:   TIMS3
+    provider:    yahoo
+    identifier:  TIMS3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "TIM ON"
+
+  # ── Tecnologia ────────────────────────────────────────────────────────────────
+  - unique_id:   TOTS3
+    provider:    yahoo
+    identifier:  TOTS3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Totvs ON"
+
+  - unique_id:   LWSA3
+    provider:    yahoo
+    identifier:  LWSA3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Locaweb ON"
+
+  - unique_id:   POSI3
+    provider:    yahoo
+    identifier:  POSI3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Positivo Tecnologia ON"
+
+  # ── Transporte e Logística ────────────────────────────────────────────────────
+  - unique_id:   AZUL4
+    provider:    yahoo
+    identifier:  AZUL4.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Azul PN"
+
+  - unique_id:   GOLL4
+    provider:    yahoo
+    identifier:  GOLL4.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Gol PN"
+
+  - unique_id:   STBP3
+    provider:    yahoo
+    identifier:  STBP3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Santos Brasil ON"
+
+  # ── Real Estate / Construção ──────────────────────────────────────────────────
+  - unique_id:   CYRE3
+    provider:    yahoo
+    identifier:  CYRE3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Cyrela ON"
+
+  - unique_id:   MRVE3
+    provider:    yahoo
+    identifier:  MRVE3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "MRV ON"
+
+  - unique_id:   EZTC3
+    provider:    yahoo
+    identifier:  EZTC3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "EZTec ON"
+
+  # ── Agronegócio e Alimentos ───────────────────────────────────────────────────
+  - unique_id:   BEEF3
+    provider:    yahoo
+    identifier:  BEEF3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Minerva ON"
+
+  - unique_id:   BRFS3
+    provider:    yahoo
+    identifier:  BRFS3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "BRF ON"
+
+  - unique_id:   MRFG3
+    provider:    yahoo
+    identifier:  MRFG3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Marfrig ON"
+
+  - unique_id:   MDIA3
+    provider:    yahoo
+    identifier:  MDIA3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "M. Dias Branco ON"
+
+  # ── Varejo Alimentar ──────────────────────────────────────────────────────────
+  - unique_id:   ASAI3
+    provider:    yahoo
+    identifier:  ASAI3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Assaí Atacadista ON"
+
+  - unique_id:   CRFB3
+    provider:    yahoo
+    identifier:  CRFB3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Carrefour Brasil ON"
+
+  # ── Consumo e Moda ────────────────────────────────────────────────────────────
+  - unique_id:   ARZZ3
+    provider:    yahoo
+    identifier:  ARZZ3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Arezzo ON"
+
+  - unique_id:   NTCO3
+    provider:    yahoo
+    identifier:  NTCO3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Natura &Co ON"
+
+  - unique_id:   VIVA3
+    provider:    yahoo
+    identifier:  VIVA3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Vivara ON"
+
+  - unique_id:   CVCB3
+    provider:    yahoo
+    identifier:  CVCB3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "CVC Brasil ON"
+
+  # ── Saúde Adicional ───────────────────────────────────────────────────────────
+  - unique_id:   DASA3
+    provider:    yahoo
+    identifier:  DASA3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Dasa ON"
+
+  - unique_id:   HYPE3
+    provider:    yahoo
+    identifier:  HYPE3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Hypera ON"
+
+  # ── Utilities Adicional ───────────────────────────────────────────────────────
+  - unique_id:   ALUP11
+    provider:    yahoo
+    identifier:  ALUP11.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Alupar Units"
+
+  - unique_id:   CPLE6
+    provider:    yahoo
+    identifier:  CPLE6.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Copel PNB"
+
+  - unique_id:   ENGI11
+    provider:    yahoo
+    identifier:  ENGI11.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Energisa Units"
+
+  - unique_id:   TAEE11
+    provider:    yahoo
+    identifier:  TAEE11.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Taesa Units"
+
+  - unique_id:   ELET6
+    provider:    yahoo
+    identifier:  ELET6.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Eletrobras PNB"
+
+  # ── Energia Adicional ─────────────────────────────────────────────────────────
+  - unique_id:   RAIZ4
+    provider:    yahoo
+    identifier:  RAIZ4.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Raízen PN"
+
+  - unique_id:   RRRP3
+    provider:    yahoo
+    identifier:  RRRP3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "3R Petroleum ON"
+
+  - unique_id:   UGPA3
+    provider:    yahoo
+    identifier:  UGPA3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Ultrapar ON"
+
+  # ── Mineração Adicional ───────────────────────────────────────────────────────
+  - unique_id:   CMIN3
+    provider:    yahoo
+    identifier:  CMIN3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "CSN Mineração ON"
+
+  - unique_id:   AURA33
+    provider:    yahoo
+    identifier:  AURA33.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Aura Minerals BDR"
+
+  - unique_id:   KLBN11
+    provider:    yahoo
+    identifier:  KLBN11.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Klabin Units"
+
+  # ── Indústria Adicional ───────────────────────────────────────────────────────
+  - unique_id:   POMO4
+    provider:    yahoo
+    identifier:  POMO4.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Marcopolo PN"
+
+  - unique_id:   RAPT4
+    provider:    yahoo
+    identifier:  RAPT4.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Randon PN"
+
+  - unique_id:   ECOR3
+    provider:    yahoo
+    identifier:  ECOR3.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Ecorodovias ON"
+
+  # ── Holdings ──────────────────────────────────────────────────────────────────
+  - unique_id:   BRAP4
+    provider:    yahoo
+    identifier:  BRAP4.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "Bradespar PN"
+
+  # ── Financeiro Adicional ──────────────────────────────────────────────────────
+  - unique_id:   XPBR31
+    provider:    yahoo
+    identifier:  XPBR31.SA
+    asset_class: equity_stock
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "XP Inc BDR"

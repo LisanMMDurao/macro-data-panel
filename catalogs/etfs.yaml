@@ -1,0 +1,335 @@
+# Catálogo de ETFs globais — Fonte: Yahoo Finance
+# Migrado de: data/alocation.py (ETF_UNIVERSE) + data/marketdata.py
+
+series:
+
+  # ── Renda Variável Desenvolvidos ──────────────────────────────────────────────
+  - unique_id:   ETF_SPY
+    provider:    yahoo
+    identifier:  SPY
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "SPDR S&P 500 ETF (SPY)"
+
+  - unique_id:   ETF_QQQ
+    provider:    yahoo
+    identifier:  QQQ
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Invesco Nasdaq 100 ETF (QQQ)"
+
+  - unique_id:   ETF_IWM
+    provider:    yahoo
+    identifier:  IWM
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares Russell 2000 ETF (IWM)"
+
+  - unique_id:   ETF_VTV
+    provider:    yahoo
+    identifier:  VTV
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Vanguard Value ETF (VTV)"
+
+  - unique_id:   ETF_VEA
+    provider:    yahoo
+    identifier:  VEA
+    asset_class: etf
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Vanguard FTSE Developed Markets ex-US (VEA)"
+
+  - unique_id:   ETF_EFA
+    provider:    yahoo
+    identifier:  EFA
+    asset_class: etf
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares MSCI EAFE (EFA)"
+
+  # ── Renda Variável Emergentes ──────────────────────────────────────────────────
+  - unique_id:   ETF_VWO
+    provider:    yahoo
+    identifier:  VWO
+    asset_class: etf
+    region:      EM
+    frequency:   B
+    lineage:     pipeline
+    description: "Vanguard FTSE Emerging Markets (VWO)"
+
+  - unique_id:   ETF_EWZ
+    provider:    yahoo
+    identifier:  EWZ
+    asset_class: etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares MSCI Brazil (EWZ)"
+
+  - unique_id:   ETF_EEM
+    provider:    yahoo
+    identifier:  EEM
+    asset_class: etf
+    region:      EM
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares MSCI Emerging Markets (EEM)"
+
+  - unique_id:   ETF_FXI
+    provider:    yahoo
+    identifier:  FXI
+    asset_class: etf
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares FTSE China 50 (FXI)"
+
+  - unique_id:   ETF_INDA
+    provider:    yahoo
+    identifier:  INDA
+    asset_class: etf
+    region:      ASIA
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares MSCI India (INDA)"
+
+  - unique_id:   ETF_ILF
+    provider:    yahoo
+    identifier:  ILF
+    asset_class: etf
+    region:      EM
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares MSCI Latin America (ILF)"
+
+  # ── Renda Variável Setorial ────────────────────────────────────────────────────
+  - unique_id:   ETF_XLF
+    provider:    yahoo
+    identifier:  XLF
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Financial Select Sector SPDR (XLF)"
+
+  - unique_id:   ETF_XLE
+    provider:    yahoo
+    identifier:  XLE
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Energy Select Sector SPDR (XLE)"
+
+  - unique_id:   ETF_XLK
+    provider:    yahoo
+    identifier:  XLK
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Technology Select Sector SPDR (XLK)"
+
+  - unique_id:   ETF_XLV
+    provider:    yahoo
+    identifier:  XLV
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Health Care Select Sector SPDR (XLV)"
+
+  - unique_id:   ETF_XLU
+    provider:    yahoo
+    identifier:  XLU
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Utilities Select Sector SPDR (XLU)"
+
+  # ── Tecnologia Temática ────────────────────────────────────────────────────────
+  - unique_id:   ETF_VGT
+    provider:    yahoo
+    identifier:  VGT
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Vanguard Information Technology (VGT)"
+
+  - unique_id:   ETF_ARKK
+    provider:    yahoo
+    identifier:  ARKK
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "ARK Innovation ETF (ARKK)"
+
+  - unique_id:   ETF_SOXX
+    provider:    yahoo
+    identifier:  SOXX
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares Semiconductor ETF (SOXX)"
+
+  - unique_id:   ETF_SMH
+    provider:    yahoo
+    identifier:  SMH
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "VanEck Semiconductor ETF (SMH)"
+
+  - unique_id:   ETF_BOTZ
+    provider:    yahoo
+    identifier:  BOTZ
+    asset_class: etf
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Global X Robotics & AI ETF (BOTZ)"
+
+  - unique_id:   ETF_AIQ
+    provider:    yahoo
+    identifier:  AIQ
+    asset_class: etf
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Global X Artificial Intelligence & Technology (AIQ)"
+
+  - unique_id:   ETF_CIBR
+    provider:    yahoo
+    identifier:  CIBR
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "First Trust Cybersecurity ETF (CIBR)"
+
+  - unique_id:   ETF_CLOU
+    provider:    yahoo
+    identifier:  CLOU
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Global X Cloud Computing ETF (CLOU)"
+
+  - unique_id:   ETF_IGV
+    provider:    yahoo
+    identifier:  IGV
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares Expanded Tech-Software Sector ETF (IGV)"
+
+  # ── Commodities ETF ───────────────────────────────────────────────────────────
+  - unique_id:   ETF_GLD
+    provider:    yahoo
+    identifier:  GLD
+    asset_class: etf
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "SPDR Gold Shares (GLD)"
+
+  - unique_id:   ETF_SLV
+    provider:    yahoo
+    identifier:  SLV
+    asset_class: etf
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares Silver Trust (SLV)"
+
+  - unique_id:   ETF_DBC
+    provider:    yahoo
+    identifier:  DBC
+    asset_class: etf
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Invesco DB Commodity Index (DBC)"
+
+  - unique_id:   ETF_USO
+    provider:    yahoo
+    identifier:  USO
+    asset_class: etf
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "United States Oil Fund (USO)"
+
+  # ── REITs ────────────────────────────────────────────────────────────────────
+  - unique_id:   ETF_VNQ
+    provider:    yahoo
+    identifier:  VNQ
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Vanguard Real Estate ETF (VNQ)"
+
+  - unique_id:   ETF_VNQI
+    provider:    yahoo
+    identifier:  VNQI
+    asset_class: etf
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Vanguard Intl Real Estate ETF (VNQI)"
+
+  # ── Volatilidade / Hedge ──────────────────────────────────────────────────────
+  - unique_id:   ETF_VIXY
+    provider:    yahoo
+    identifier:  VIXY
+    asset_class: etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "ProShares VIX Short-Term Futures (VIXY)"
+
+  - unique_id:   ETF_BZQ
+    provider:    yahoo
+    identifier:  BZQ
+    asset_class: etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ProShares UltraShort MSCI Brazil (BZQ) — 2x short"
+
+  - unique_id:   IRON_ORE_L
+    provider:    yahoo
+    identifier:  IRON.L
+    asset_class: commodity_metal
+    region:      GLOBAL
+    frequency:   B
+    lineage:     pipeline
+    description: "Minério de Ferro ETF (IRON.L — London Stock Exchange)"
+
+  - unique_id:   UBL_BRAZIL_BOND
+    provider:    yahoo
+    identifier:  UBL
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares Brazil Government Bond ETF (UBL)"

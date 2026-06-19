@@ -1,0 +1,12 @@
+{
+  "comment": "Mock payload for Yahoo Finance ^BVSP — used by test_yahoo.py",
+  "unique_id": "IBOVESPA",
+  "ticker": "^BVSP",
+  "rows": [
+    {"ds": "2023-01-02", "y": 107003.0},
+    {"ds": "2023-01-03", "y": 104175.0},
+    {"ds": "2023-01-04", "y": 105029.0},
+    {"ds": "2023-01-05", "y": 106030.0},
+    {"ds": "2023-01-06", "y": 108487.0}
+  ]
+}

@@ -1,0 +1,268 @@
+# Catálogo de renda fixa — Fonte: Yahoo Finance
+# Migrado de: data/marketdata.py + data/alocation.py
+
+series:
+
+  # ── US Treasuries — Yields ────────────────────────────────────────────────────
+  - unique_id:   US10Y_YIELD
+    provider:    yahoo
+    identifier:  ^TNX
+    asset_class: fixed_income_bond
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "US Treasury 10 Years Yield (%)"
+
+  - unique_id:   US2Y_YIELD
+    provider:    yahoo
+    identifier:  ^IRX
+    asset_class: fixed_income_bond
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "US Treasury 2 Years Yield (%) — proxy IRX 13W"
+
+  - unique_id:   US30Y_YIELD
+    provider:    yahoo
+    identifier:  ^TYX
+    asset_class: fixed_income_bond
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "US Treasury 30 Years Yield (%)"
+
+  # ── US Fixed Income ETFs ──────────────────────────────────────────────────────
+  - unique_id:   TLT
+    provider:    yahoo
+    identifier:  TLT
+    asset_class: fixed_income_etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares 20+ Year Treasury Bond ETF (TLT)"
+
+  - unique_id:   IEF
+    provider:    yahoo
+    identifier:  IEF
+    asset_class: fixed_income_etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares 7-10 Year Treasury Bond ETF (IEF)"
+
+  - unique_id:   SHY
+    provider:    yahoo
+    identifier:  SHY
+    asset_class: fixed_income_etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares 1-3 Year Treasury Bond ETF (SHY)"
+
+  - unique_id:   TIP
+    provider:    yahoo
+    identifier:  TIP
+    asset_class: fixed_income_etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares TIPS Bond ETF (Inflation Protected)"
+
+  - unique_id:   LQD
+    provider:    yahoo
+    identifier:  LQD
+    asset_class: fixed_income_etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares Investment Grade Corporate Bond ETF (LQD)"
+
+  - unique_id:   HYG
+    provider:    yahoo
+    identifier:  HYG
+    asset_class: fixed_income_etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares High Yield Corporate Bond ETF (HYG)"
+
+  - unique_id:   AGG
+    provider:    yahoo
+    identifier:  AGG
+    asset_class: fixed_income_etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares Core US Aggregate Bond ETF (AGG)"
+
+  - unique_id:   BND
+    provider:    yahoo
+    identifier:  BND
+    asset_class: fixed_income_etf
+    region:      US
+    frequency:   B
+    lineage:     pipeline
+    description: "Vanguard Total Bond Market ETF (BND)"
+
+  - unique_id:   EMB
+    provider:    yahoo
+    identifier:  EMB
+    asset_class: fixed_income_etf
+    region:      EM
+    frequency:   B
+    lineage:     pipeline
+    description: "iShares EM USD Bond ETF (EMB)"
+
+  # ── Renda Fixa Brasil (ETFs) ──────────────────────────────────────────────────
+  - unique_id:   IRFM11
+    provider:    yahoo
+    identifier:  IRFM11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF IRF-M1 (DI Futuro Proxy)"
+
+  - unique_id:   IMAB11
+    provider:    yahoo
+    identifier:  IMAB11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF IMA-B (NTN-B indexado IPCA)"
+
+  - unique_id:   IB5M11
+    provider:    yahoo
+    identifier:  IB5M11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF IMA-B5+ (NTN-B longa duração)"
+
+  - unique_id:   FIXA11
+    provider:    yahoo
+    identifier:  FIXA11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF CDI (Prefixados/CDI)"
+
+  - unique_id:   LFTS11
+    provider:    yahoo
+    identifier:  LFTS11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Tesouro Selic (LFTS)"
+
+  - unique_id:   BOVA11
+    provider:    yahoo
+    identifier:  BOVA11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Ibovespa (BOVA11) — proxy benchmark"
+
+  - unique_id:   B5P211
+    provider:    yahoo
+    identifier:  B5P211.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF IMA-B5 P2 (B5P211)"
+
+  - unique_id:   NTNS11
+    provider:    yahoo
+    identifier:  NTNS11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF NTN-B Curtas (NTNS11)"
+
+  - unique_id:   PREF11
+    provider:    yahoo
+    identifier:  PREF11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Prefixados (PREF11)"
+
+  - unique_id:   JURO11
+    provider:    yahoo
+    identifier:  JURO11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Juros Reais (JURO11)"
+
+  - unique_id:   TFLO11
+    provider:    yahoo
+    identifier:  TFLO11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Tesouro Flutuante (TFLO11)"
+
+  - unique_id:   CDII11
+    provider:    yahoo
+    identifier:  CDII11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Crédito DI (CDII11)"
+
+  - unique_id:   CPTI11
+    provider:    yahoo
+    identifier:  CPTI11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Crédito Privado (CPTI11)"
+
+  - unique_id:   DEBB11
+    provider:    yahoo
+    identifier:  DEBB11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Debêntures (DEBB11)"
+
+  - unique_id:   IDKA11
+    provider:    yahoo
+    identifier:  IDKA11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF IDKA (IDKA11)"
+
+  - unique_id:   GOVE11
+    provider:    yahoo
+    identifier:  GOVE11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF Tesouro Prefixado Longo (GOVE11)"
+
+  - unique_id:   MATB11
+    provider:    yahoo
+    identifier:  MATB11.SA
+    asset_class: fixed_income_etf
+    region:      BR
+    frequency:   B
+    lineage:     pipeline
+    description: "ETF IMA-B Total (MATB11)"

@@ -1,0 +1,70 @@
+# Catálogo de séries derivadas / customizadas
+# Linhagem: custom — preparadas externamente com regras de negócio ou metodologias
+# específicas. O framework NÃO gera essas séries — apenas as lê do caminho local.
+#
+# Convenção:
+#   identifier = caminho do arquivo (relativo ao diretório de trabalho)
+#   data/custom/<arquivo>.parquet é o local padrão
+#
+# Responsabilidade do analista:
+#   - Manter os arquivos atualizados
+#   - Registrar o script que gera o dado em metadata.source_script
+#   - Atualizar metadata.last_updated após cada regeneração
+
+series:
+
+  - unique_id:   HIATO_PIB
+    provider:    local_file
+    identifier:  "data/custom/hiato_pib.parquet"
+    asset_class: derived
+    region:      BR
+    frequency:   QE
+    lineage:     custom
+    description: "Hiato do produto — HP filter com λ=1600 sobre IBC-Br trimestral"
+    metadata:
+      source_script:  "scripts/prepare_hiato.py"
+      methodology:    "HP filter (lambda=1600), base: IBC-Br SA trimestral"
+      last_updated:   "2026-06-08"
+      schema:         "[unique_id, ds, y]"
+
+  - unique_id:   PTF_INDEX
+    provider:    local_file
+    identifier:  "data/custom/ptf_capital.parquet"
+    asset_class: derived
+    region:      BR
+    frequency:   QE
+    lineage:     custom
+    description: "Produtividade Total dos Fatores — resíduo Solow"
+    metadata:
+      source_script:  "scripts/prepare_capital.py"
+      methodology:    "Resíduo Solow: TFP = Y / (K^alpha * L^(1-alpha)), alpha=0.35"
+      last_updated:   "2026-06-08"
+      schema:         "[unique_id, ds, y]"
+
+  - unique_id:   CAPITAL_ESTOQUE
+    provider:    local_file
+    identifier:  "data/custom/capital_estoque.parquet"
+    asset_class: derived
+    region:      BR
+    frequency:   QE
+    lineage:     custom
+    description: "Estoque de Capital — método do inventário perpétuo (K_{t+1} = (1-δ)K_t + I_t)"
+    metadata:
+      source_script:  "scripts/prepare_capital.py"
+      methodology:    "Perpetual Inventory Method, delta=0.05, base FBCF"
+      last_updated:   "2026-06-08"
+      schema:         "[unique_id, ds, y]"
+
+  - unique_id:   TAXA_JUROS_REAL
+    provider:    local_file
+    identifier:  "data/custom/taxa_juros_real.parquet"
+    asset_class: derived
+    region:      BR
+    frequency:   ME
+    lineage:     custom
+    description: "Taxa de juros real ex-ante (Selic nominal - expectativa IPCA 12m)"
+    metadata:
+      source_script:  "scripts/prepare_rates.py"
+      methodology:    "Fisher equation: r = (1 + i) / (1 + pi_exp) - 1"
+      last_updated:   "2026-06-08"
+      schema:         "[unique_id, ds, y]"
